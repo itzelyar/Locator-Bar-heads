@@ -2,9 +2,14 @@
 
 A small Fabric mod for Minecraft 26.2. The locator bar shows the **heads** of the other players instead of colored dots, and **how far away** they are.
 
+![The heads of the players on the locator bar](pictures/heads.png)
+
 - The head of every player on the bar, with a thin border in the color that Minecraft gives him.
 - The distance under the head, like `85m` or `1.2km`. An arrow says that the player is much higher or lower than you.
 - Hold Tab to see the names too.
+
+![With names](pictures/names.png)
+
 - When two heads are at the same place, the nearest player is on top.
 
 ## Settings
