@@ -1,0 +1,20 @@
+{
+  "locatorheads.options": "Locator Bar Heads",
+  "locatorheads.option.distance": "Distance",
+  "locatorheads.option.distance.info": "Shows under every head how many blocks away the player is.",
+  "locatorheads.option.numbers": "Size of the text",
+  "locatorheads.option.numbers.info": "How big the distance and the names are.",
+  "locatorheads.option.numbers.small": "Small",
+  "locatorheads.option.numbers.big": "Big",
+  "locatorheads.option.heads": "Size of the heads",
+  "locatorheads.option.heads.info": "How big the heads on the bar are.",
+  "locatorheads.option.heads.small": "Small",
+  "locatorheads.option.heads.big": "Big",
+  "locatorheads.option.names": "Names",
+  "locatorheads.option.names.info": "Shows the name above every head. With \"When you hold Tab\" you only see the names while you hold the key for the list of players.",
+  "locatorheads.option.names.never": "Never",
+  "locatorheads.option.names.tab": "When you hold Tab",
+  "locatorheads.option.names.always": "Always",
+  "locatorheads.option.behind": "Players behind you",
+  "locatorheads.option.behind.info": "Also shows players that are behind you. Their heads are dark and at the end of the bar."
+}

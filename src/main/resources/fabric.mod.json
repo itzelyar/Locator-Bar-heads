@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "locatorheads",
+  "version": "${version}",
+  "name": "Locator Bar Heads",
+  "description": "The locator bar shows the heads of the other players instead of colored dots, and how far away they are.",
+  "authors": [
+    "itzelyar"
+  ],
+  "contact": {
+    "homepage": "https://github.com/itzelyar/Locator-Bar-heads",
+    "sources": "https://github.com/itzelyar/Locator-Bar-heads"
+  },
+  "license": "MIT",
+  "icon": "assets/locatorheads/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.locatorheads.LocatorHeads"
+    ],
+    "client": [
+      "com.locatorheads.LocatorHeadsClient"
+    ],
+    "modmenu": [
+      "com.locatorheads.MenuEntry"
+    ]
+  },
+  "mixins": [
+    {
+      "config": "locatorheads.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.0",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "modmenu": "*"
+  }
+}

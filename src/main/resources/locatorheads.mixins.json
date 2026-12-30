@@ -1,0 +1,11 @@
+{
+  "required": true,
+  "package": "com.locatorheads.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "LocatorBarMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
